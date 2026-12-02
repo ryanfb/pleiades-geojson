@@ -2,6 +2,12 @@
   "type": "FeatureCollection",
   "title": "Dipsus",
   "id": "558822971",
+  "bbox": [
+    30.7269065,
+    36.8509483,
+    34.63,
+    37.4
+  ],
   "description": "A (river and) waterfall falling from the Taurus mountains, mentioned by Lucan.",
   "connectsWith": [
     "648792",
@@ -13,7 +19,13 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6941311555,
+          37.1575884872
+        ]
+      },
       "properties": {
         "description": "representative point"
       }
