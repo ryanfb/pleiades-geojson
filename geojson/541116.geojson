@@ -3,10 +3,10 @@
   "title": "(S)Tymphaia",
   "id": "541116",
   "bbox": [
-    21.0,
-    39.5,
-    21.5,
-    40.0
+    21.1029030037,
+    39.9188840345,
+    21.7388139575,
+    40.0336930281
   ],
   "description": "An ancient place, cited: BAtlas 55 A1 (S)Tymphaia",
   "names": [
@@ -19,8 +19,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.25,
-          39.75
+          21.4222474461,
+          39.9849999418
         ]
       },
       "properties": {
@@ -29,39 +29,63 @@
     },
     {
       "geometry": {
-        "type": "Polygon",
+        "type": "MultiLineString",
         "coordinates": [
           [
             [
-              21.0,
-              39.5
+              21.102903003715994,
+              40.03250329756156
             ],
             [
-              21.0,
-              40.0
+              21.14811276282677,
+              40.03369302806448
             ],
             [
-              21.5,
-              40.0
+              21.18737386942297,
+              40.03012383655573
             ],
             [
-              21.5,
-              39.5
+              21.225445245516255,
+              40.03250329756156
             ],
             [
-              21.0,
-              39.5
+              21.282552309656182,
+              40.03369302806448
+            ],
+            [
+              21.353341274579634,
+              40.006924091748886
+            ],
+            [
+              21.424252186879755,
+              39.99289221190912
+            ],
+            [
+              21.483143846774055,
+              39.97326165861102
+            ],
+            [
+              21.556190325326668,
+              39.955170814872076
+            ],
+            [
+              21.654343091817168,
+              39.918884034533164
+            ],
+            [
+              21.738813957524144,
+              39.918884034533164
             ]
           ]
         ]
       },
-      "id": "batlas-location",
+      "id": "batlas-map-label-location",
       "type": "Feature",
       "properties": {
-        "description": null,
-        "location_precision": "rough",
-        "title": "Barrington Atlas location",
-        "link": "http://pleiades.stoa.org/places/541116/batlas-location"
+        "description": "Centerline/arc of label location used on the Barrington Atlas map for this feature",
+        "location_precision": "precise",
+        "title": "BAtlas Map Label Location",
+        "link": "http://pleiades.stoa.org/places/541116/batlas-map-label-location"
       }
     }
   ]
