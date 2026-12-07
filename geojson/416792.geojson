@@ -2,9 +2,14 @@
   "type": "FeatureCollection",
   "title": "Clusiolum",
   "id": "416792",
+  "bbox": [
+    12.6405466,
+    42.560247,
+    12.646763,
+    42.5641417
+  ],
   "description": "Clusiolum is an unlocated site in Umbria. Pliny the Elder discusses it in connection with the Felginates who at one point held Clusiolum. Its location is described as being above Interamna (\"supra Interamnam\").",
   "connectsWith": [
-    "413360",
     "413360",
     "413178"
   ],
@@ -14,7 +19,13 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6436548,
+          42.56219435
+        ]
+      },
       "properties": {
         "description": "representative point"
       }
